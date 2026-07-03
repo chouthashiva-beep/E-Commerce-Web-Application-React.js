@@ -1,0 +1,16 @@
+.ProductPage{
+    min-height: 100vh;
+}
+
+.halfDiv {
+    width: 50%;
+
+}
+.ProductImagesDiv{
+    height: 100vh;
+    background-color: black;
+}
+.ProductInfoDiv{
+    height: 100vh;
+   
+}
