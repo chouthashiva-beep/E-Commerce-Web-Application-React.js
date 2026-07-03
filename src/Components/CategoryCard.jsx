@@ -12,7 +12,7 @@ function CategoryCard({fileName,CategoryName}) {
     >
       {/* Card Image */}
       <img
-        src={`public/${fileName}`}
+        src={`/${fileName}`}
         alt="Card image"
         style={{
           width: "100%",
